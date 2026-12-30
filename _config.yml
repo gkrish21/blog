@@ -1,0 +1,18 @@
+# Site settings: change these to make the blog yours.
+title: Gopal's Blog
+author: Gopal
+description: Notes on software, data, and what I'm learning along the way.
+
+# The address where the blog is online.
+url: "https://gkrish21.github.io"
+baseurl: "/blog"
+
+permalink: /:year/:month/:day/:title/
+timezone: America/Chicago
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+
+exclude:
+  - README.md
