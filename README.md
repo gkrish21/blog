@@ -4,4 +4,20 @@ A simple Jekyll blog. It runs for free on GitHub Pages or Cloudflare Pages.
 
 - Change the title, description and address in `_config.yml`.
 - Edit the About page in `about.md`.
-- Add posts as Markdown files in `_posts`, named `YYYY-MM-DD-title.md`.
+
+## How to add a post
+
+1. Make a new file in `_posts`, named with the date and a short title, such as `2027-01-05-my-next-post.md`.
+2. Start it with these lines, and change the title and tags:
+
+   ```yaml
+   ---
+   layout: post
+   title: "My next post"
+   tags: [learning]
+   ---
+   ```
+
+3. Write the post below them in [Markdown](https://www.markdownguide.org/basic-syntax/).
+
+Once the site is online, saving the file to the `main` branch publishes the post a minute or so later. A post dated in the future may stay hidden until the site is next built after that date.
